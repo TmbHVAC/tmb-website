@@ -1,271 +1,491 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>AC Repair & Installation | North Tonawanda, NY | TMB</title>
-  <meta name="description" content="Professional air conditioning repair, installation, replacement and maintenance in North Tonawanda, Buffalo and Western New York. Call 716-954-9186.">
-  <link rel="canonical" href="https://tmbhvac.com/air-conditioning.html">
+<title>AC Repair & Installation in North Tonawanda, NY | TMB Heating & Cooling</title>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Air Conditioning Repair and Installation",
-    "serviceType": "Air Conditioning Repair and Installation",
-    "url": "https://tmbhvac.com/air-conditioning.html",
-    "provider": {
-      "@type": "HVACBusiness",
-      "@id": "https://tmbhvac.com/#business",
-      "name": "TMB Heating and Cooling LLC",
-      "telephone": "+17169549186",
-      "url": "https://tmbhvac.com/"
-    },
-    "areaServed": [
-      "North Tonawanda, NY",
-      "Erie County, NY",
-      "Niagara County, NY"
-    ]
+<meta name="description" content="Professional air conditioning repair, installation, replacement and maintenance in North Tonawanda, NY. Serving Erie and Niagara counties. Call TMB Heating and Cooling at 716-954-9186.">
+
+<link rel="canonical" href="https://tmbhvac.com/air-conditioning.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Air Conditioning Repair and Installation",
+  "serviceType": "Air Conditioning Services",
+  "url": "https://tmbhvac.com/air-conditioning.html",
+  "provider": {
+    "@type": "HVACBusiness",
+    "@id": "https://tmbhvac.com/#business",
+    "name": "TMB Heating and Cooling LLC",
+    "telephone": "+17169549186",
+    "url": "https://tmbhvac.com/"
+  },
+  "areaServed": [
+    "North Tonawanda, NY",
+    "Erie County, NY",
+    "Niagara County, NY"
+  ]
+}
+</script>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4faff;
+  color: #12263a;
+  line-height: 1.7;
+  padding-bottom: 65px;
+}
+
+header {
+  background: #081426;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header img {
+  width: 72px;
+  height: auto;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(135deg, #d8f2ff, #ffffff);
+  padding: 65px 6%;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #06658a;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(34px, 6vw, 58px);
+  line-height: 1.12;
+  margin: 18px auto;
+  max-width: 900px;
+  color: #102b46;
+}
+
+h2 {
+  font-size: 29px;
+  line-height: 1.25;
+  color: #102b46;
+}
+
+.hero p {
+  max-width: 720px;
+  margin: 20px auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 23px;
+  margin: 6px;
+  border-radius: 8px;
+  background: #c94d09;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.secondary {
+  background: #075b85;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 42px 6%;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 720px;
+  margin: 35px auto 0;
+}
+
+figure {
+  margin: 0;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px #123b5415;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+figcaption {
+  padding: 12px;
+  color: #075b85;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  border-top: 4px solid #1685bb;
+  box-shadow: 0 5px 20px #12263a0c;
+}
+
+.card h3 {
+  color: #075b85;
+  margin-top: 0;
+}
+
+.blue-section {
+  background: #103b57;
+  color: white;
+}
+
+.blue-section h2 {
+  color: white;
+}
+
+.blue-section li {
+  margin-bottom: 10px;
+}
+
+details {
+  background: white;
+  border: 1px solid #d7e6ef;
+  padding: 19px;
+  border-radius: 9px;
+  margin: 12px 0;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+  color: #103b57;
+}
+
+.service-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.service-links a {
+  background: white;
+  border: 1px solid #c4dce9;
+  border-radius: 8px;
+  padding: 12px 18px;
+  color: #075b85;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cta {
+  text-align: center;
+  background: #d8f2ff;
+  padding: 45px 6%;
+}
+
+footer {
+  background: #081426;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 5%;
+  font-size: 14px;
+}
+
+footer a {
+  color: white;
+}
+
+.sticky-call {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #c94d09;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  z-index: 100;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 40px 5%;
   }
-  </script>
 
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #0f172a;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      padding-bottom: 70px;
-    }
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      padding: 12px 20px;
-      background: #020617;
-    }
-    .logo {
-      width: 82px;
-      height: auto;
-    }
-    .btn {
-      display: inline-block;
-      background: #f97316;
-      color: #fff;
-      padding: 14px 22px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .secondary {
-      background: transparent;
-      border: 1px solid #94a3b8;
-    }
-    .hero {
-      text-align: center;
-      padding: 65px 20px;
-      background: linear-gradient(145deg,#020617,#1e293b);
-    }
-    h1 {
-      font-size: clamp(30px,5vw,52px);
-      line-height: 1.15;
-      margin: 15px auto;
-      max-width: 850px;
-    }
-    h2 { line-height: 1.2; }
-    .hero p {
-      color: #cbd5e1;
-      max-width: 720px;
-      margin: 20px auto;
-    }
-    .reviews {
-      color: #fbbf24;
-      font-weight: bold;
-      margin: 20px 0;
-    }
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-    }
-    section { padding: 50px 20px; }
-    .wrap {
-      max-width: 1050px;
-      margin: auto;
-    }
-    .light {
-      background: #f8fafc;
-      color: #0f172a;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 20px;
-    }
-    .card {
-      background: #fff;
-      border: 1px solid #e2e8f0;
-      padding: 24px;
-      border-radius: 14px;
-    }
-    .gallery {
-      max-width: 800px;
-      margin: auto;
-    }
-    figure { margin: 0; }
-    figure img {
-      display: block;
-      width: 100%;
-      height: auto;
-      aspect-ratio: 3/4;
-      object-fit: contain;
-      background: #e2e8f0;
-      border-radius: 12px;
-    }
-    figcaption { text-align: center; }
-    .center { text-align: center; }
-    footer {
-      background: #020617;
-      padding: 35px 20px;
-      text-align: center;
-    }
-    footer a { color: #fff; }
-    .sticky-call {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      background: #f97316;
-      text-align: center;
-      padding: 15px;
-      color: white;
-      font-weight: bold;
-      text-decoration: none;
-    }
-    @media (max-width: 600px) {
-      .hero { padding: 32px 16px; }
-      section { padding: 36px 16px; }
-      .grid { grid-template-columns: 1fr; }
-      .gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
-      .nav .btn { font-size: 14px; padding: 12px; }
-      .card { padding: 20px; }
-    }
-  </style>
+  .gallery {
+    gap: 10px;
+  }
+
+  .container {
+    padding: 30px 5%;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  figcaption {
+    font-size: 11px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <nav class="nav">
-    <a href="/" aria-label="TMB Heating and Cooling homepage">
-      <img src="/TMBCard.png%20logo%20only.png" class="logo" alt="TMB Heating & Cooling LLC" width="1500" height="1618">
-    </a>
-    <a href="tel:17169549186" class="btn">📞 (716) 954-9186</a>
-  </nav>
+<header>
+  <a href="/">
+    <img src="/TMBCard.png%20logo%20only.png" alt="TMB Heating and Cooling LLC logo">
+  </a>
+  <a href="tel:+17169549186">(716) 954-9186</a>
+</header>
 
-  <header class="hero">
-    <h1>Air Conditioning Repair & Installation in North Tonawanda, NY</h1>
+<section class="hero">
 
-    <p>Stay comfortable throughout the summer with professional air conditioning services from your local, owner-operated HVAC contractor.</p>
+  <div class="eyebrow">RESIDENTIAL COOLING SERVICES</div>
 
-    <div class="reviews">★★★★★ 100+ Five-Star Google Reviews</div>
+  <h1>Stay Cool. Stay Comfortable.</h1>
 
-    <div class="buttons">
-      <a href="tel:17169549186" class="btn">Call Now</a>
-      <a href="/#quote" class="btn secondary">Request a Quote</a>
+  <h2>Air Conditioning Repair & Installation in North Tonawanda, NY</h2>
+
+  <p>
+    Dependable cooling starts with proper installation and accurate diagnostics.
+    TMB Heating and Cooling LLC provides professional air conditioning services
+    throughout Erie and Niagara counties.
+  </p>
+
+  <a class="button" href="tel:+17169549186">Schedule AC Service</a>
+  <a class="button secondary" href="/#quote">Request a Quote</a>
+
+  <div class="gallery">
+    <figure>
+      <img src="/central-air-conditioner-installation.webp"
+      alt="Central air conditioning installation by TMB Heating and Cooling in Western New York">
+      <figcaption>Central AC Installation</figcaption>
+    </figure>
+
+    <figure>
+      <img src="/rheem-air-conditioner-installation.webp"
+      alt="Rheem outdoor air conditioning unit installed by TMB Heating and Cooling">
+      <figcaption>Rheem AC Installation</figcaption>
+    </figure>
+  </div>
+
+  <p><strong>Owner-Operated • Honest Diagnostics • 100+ Five-Star Google Reviews</strong></p>
+
+</section>
+
+<section class="container">
+
+  <h2>Complete Air Conditioning Services</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>AC Repair</h3>
+      <p>
+        Troubleshooting and repair of cooling problems, electrical failures,
+        refrigerant issues, frozen evaporator coils and airflow restrictions.
+      </p>
     </div>
 
-    <p>24/7 Emergency HVAC Service Available</p>
-  </header>
-
-  <section class="light">
-    <div class="wrap">
-      <h2>Professional Air Conditioning Services</h2>
-
-      <div class="grid">
-
-        <div class="card">
-          <h3>❄️ Air Conditioning Repair</h3>
-          <p>Diagnostics and repairs for systems blowing warm air, freezing up, struggling to maintain temperature or failing to operate.</p>
-        </div>
-
-        <div class="card">
-          <h3>🏠 Central Air Installation</h3>
-          <p>Professional central air conditioning replacements and new installations, with equipment selected for your home's cooling needs.</p>
-        </div>
-
-        <div class="card">
-          <h3>🛠️ AC Maintenance</h3>
-          <p>Seasonal system inspections, cleaning, electrical checks and performance testing to help improve reliability and efficiency.</p>
-        </div>
-
-        <div class="card">
-          <h3>🌡️ Cooling System Diagnostics</h3>
-          <p>Refrigerant system diagnostics, airflow measurements, electrical troubleshooting and cooling performance evaluations.</p>
-        </div>
-
-      </div>
+    <div class="card">
+      <h3>AC Installation & Replacement</h3>
+      <p>
+        Professional central air conditioning installation with properly sized
+        equipment selected for your home's cooling needs.
+      </p>
     </div>
-  </section>
 
-  <section>
-    <div class="wrap">
-      <h2>Should You Repair or Replace Your Air Conditioner?</h2>
-
-      <p>Poor cooling does not always mean your air conditioner needs to be replaced. Problems with airflow, electrical components or refrigerant systems can reduce performance.</p>
-
-      <p>TMB Heating & Cooling evaluates your equipment's condition, age, efficiency and repair needs before recommending a solution.</p>
-
-      <p>When replacement makes sense, we consider equipment sizing, energy efficiency, ductwork and indoor comfort to provide an installation suited to your home.</p>
+    <div class="card">
+      <h3>Preventative Maintenance</h3>
+      <p>
+        Seasonal inspections, coil condition checks, electrical testing and
+        performance evaluations to help maintain reliable operation.
+      </p>
     </div>
-  </section>
 
-  <section class="light">
-    <div class="wrap center">
-      <h2>Recent Air Conditioning Installations</h2>
-      <p>Real work completed by TMB Heating & Cooling.</p>
+  </div>
 
-      <div class="grid gallery">
-        <figure>
-          <img src="/central-air-conditioner-installation.webp" alt="Residential central air conditioning installation by TMB Heating and Cooling" loading="lazy" width="768" height="1022">
-          <figcaption>Central Air Conditioning Installation</figcaption>
-        </figure>
+</section>
 
-        <figure>
-          <img src="/rheem-air-conditioner-installation.webp" alt="Rheem outdoor air conditioner installed by TMB Heating and Cooling" loading="lazy" width="768" height="1022">
-          <figcaption>Rheem Air Conditioning Installation</figcaption>
-        </figure>
-      </div>
+<section class="blue-section">
+
+  <div class="container">
+
+    <h2>Is Your Air Conditioner Struggling?</h2>
+
+    <p>Common signs that your cooling system needs professional attention include:</p>
+
+    <ul>
+      <li>Warm air coming from your vents</li>
+      <li>Air conditioner running without cooling your home</li>
+      <li>Ice forming on refrigerant lines or the indoor coil</li>
+      <li>Unusual noises or frequent system cycling</li>
+      <li>Uneven temperatures throughout the house</li>
+      <li>Unexpected increases in electricity usage</li>
+      <li>Outdoor unit failing to start</li>
+    </ul>
+
+    <a class="button" href="tel:+17169549186">Get Professional Help</a>
+
+  </div>
+
+</section>
+
+<section class="container">
+
+  <h2>Repair or Replace Your Air Conditioner?</h2>
+
+  <p>
+    Not every cooling problem requires new equipment. We evaluate the
+    condition, age, efficiency and performance of your existing system
+    before recommending the most practical solution.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Consider Repair When</h3>
+      <ul>
+        <li>The system is otherwise reliable</li>
+        <li>The issue is isolated to a repairable component</li>
+        <li>Repair costs are reasonable</li>
+      </ul>
     </div>
-  </section>
 
-  <section>
-    <div class="wrap center">
-      <h2>Your Local Air Conditioning Contractor</h2>
-
-      <p>Serving North Tonawanda, Tonawanda, Buffalo, Amherst, Kenmore, Grand Island, Niagara Falls, Lockport and surrounding communities throughout Erie and Niagara County.</p>
-
-      <p>Owner-operated service. Honest diagnostics. Quality workmanship.</p>
-
-      <div class="buttons">
-        <a href="tel:17169549186" class="btn">Schedule AC Service</a>
-        <a href="/#quote" class="btn secondary">Request a Free Quote</a>
-      </div>
+    <div class="card">
+      <h3>Consider Replacement When</h3>
+      <ul>
+        <li>Breakdowns are becoming frequent</li>
+        <li>The system struggles to maintain temperature</li>
+        <li>Major repairs are becoming expensive</li>
+      </ul>
     </div>
-  </section>
 
-  <footer>
-    <strong>TMB Heating & Cooling LLC</strong><br>
-    Temperature Made Better<br>
-    <a href="tel:17169549186">(716) 954-9186</a>
-    <p><a href="/">Return to Homepage</a></p>
-  </footer>
+  </div>
 
-  <a href="tel:17169549186" class="sticky-call">📞 Call Now: (716) 954-9186</a>
+</section>
+
+<section class="container">
+
+  <h2>Frequently Asked Questions</h2>
+
+  <details>
+    <summary>Why is my AC running but not cooling?</summary>
+    <p>
+      Possible causes include restricted airflow, dirty coils, refrigerant
+      problems or electrical and mechanical failures. Proper diagnostic
+      testing helps identify the underlying issue.
+    </p>
+  </details>
+
+  <details>
+    <summary>How often should air conditioning be serviced?</summary>
+    <p>
+      Annual maintenance, preferably before summer, is generally recommended
+      to identify potential problems and maintain cooling performance.
+    </p>
+  </details>
+
+  <details>
+    <summary>Do you install central air conditioning systems?</summary>
+    <p>
+      Yes. TMB provides central air conditioning installation and replacement,
+      including cooling systems paired with forced-air furnaces.
+    </p>
+  </details>
+
+  <details>
+    <summary>Can I install air conditioning without existing ductwork?</summary>
+    <p>
+      Ductless mini-split systems may provide an effective cooling solution
+      for homes without conventional ductwork.
+      <a href="/mini-splits.html">Learn more about mini-splits.</a>
+    </p>
+  </details>
+
+  <details>
+    <summary>What areas do you serve?</summary>
+    <p>
+      Based in North Tonawanda, TMB Heating and Cooling serves residential
+      customers throughout Erie and Niagara counties, including Tonawanda,
+      Amherst, Buffalo, Wheatfield, Lockport and surrounding communities.
+    </p>
+  </details>
+
+</section>
+
+<section class="container">
+
+  <h2>Explore Our Other HVAC Services</h2>
+
+  <div class="service-links">
+    <a href="/furnace-repair.html">Furnaces</a>
+    <a href="/boiler-repair.html">Boilers</a>
+    <a href="/water-heater.html">Water Heaters</a>
+    <a href="/heat-pumps.html">Heat Pumps</a>
+    <a href="/mini-splits.html">Mini-Splits</a>
+    <a href="/">Home</a>
+  </div>
+
+</section>
+
+<section class="cta">
+
+  <h2>Ready for Better Summer Comfort?</h2>
+
+  <p>Contact your local, owner-operated HVAC contractor.</p>
+
+  <a class="button" href="tel:+17169549186">Call (716) 954-9186</a>
+  <a class="button secondary" href="/#quote">Request a Quote</a>
+
+</section>
+
+<footer>
+  <strong>TMB Heating and Cooling LLC</strong>
+  <p>Temperature Made Better</p>
+  <p>North Tonawanda, NY | Erie & Niagara Counties</p>
+  <a href="/">tmbhvac.com</a>
+</footer>
+
+<a class="sticky-call" href="tel:+17169549186">
+  Call Now: (716) 954-9186
+</a>
 
 </body>
 </html>
